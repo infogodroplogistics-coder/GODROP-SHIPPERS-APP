@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GoDrop",
+  "description": "A real-time platform connecting cargo owners with truck drivers within a 30km radius, featuring AI-powered matching, logistics insights, and video generation tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
